@@ -5,6 +5,7 @@ I design, ship, and operate production web platforms, cross-platform mobile apps
 
 - **Web**: [gonyland.com](https://gonyland.com)
 - **Threads**: [@gonyland](https://www.threads.com/@gonyland)
+- **X**: [@Red_Gony](https://x.com/Red_Gony)
 
 ---
 
